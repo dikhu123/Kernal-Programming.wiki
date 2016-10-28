@@ -42,4 +42,4 @@ cd /media/deeksha/D410925610924002
 
 cd git/kernels/staging/
 
-git log                                   // view git history
+git log                                   // view the commit history
